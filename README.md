@@ -1,16 +1,47 @@
-## Hi there 👋
+ 👋 Hello, I'm Minh Trân
+ Business Analyst
+I'm a 3rd-year Information Technology student at HUIT🎓, focusing onBusiness Analysis
 
-<!--
-**MinhTran20051170/MinhTran20051170** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 👤 About Me
+🏛 Currently studying IT at Ho Chi Minh City University of Industry and Trade (HUIT)
+🎯 Aspiring Business Analyst
+🧠 Specialist in translating Business Needs
+🤝 Act as a bridge between Stakeholders and Technical Teams
 
-Here are some ideas to get you started:
+ 🧩 Core Skills & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Business Analysis
+- Requirement Elicitation & Analysis
+- Business Process Modeling (BPMN, Flowcharts)
+- Use Case & User Story Definition
+
+📐 BA & Documentation Tools
+- Draw.io, Figma
+- Jira, Trello
+- Excel
+
+🤖 Analytics & AI
+- AI Agents, RAG
+- Object Detection
+- Data Analytics
+
+🧰 Technical Literacy (Supporting Role)
+- Python, SQL, REST APIs
+- Java, Flutter, Dart
+- Web & Mobile System Workflows
+
+ 📌 Selected Projects
+ ☕ Coffee Management System (CMS)
+Role:Business Analyst & Analytics Designer
+- Analyzed business objectives and operational workflows for coffee shops
+- Defined functional requirements and data flows for the management system
+
+ 📱 Mobile Product Showcase App (Flutter)
+- Developed a mobile application featuring a modern Grid View product display
+- Implemented shopping cart logic and intelligent search filters
+
+---
+
+ 📫 Contact
+- 📧 Email: tranngocminhtran2005@gmail.com
+- 💻 GitHub:https://github.com/MinhTran20051170
